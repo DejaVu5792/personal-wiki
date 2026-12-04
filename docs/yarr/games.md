@@ -21,8 +21,10 @@ Useful gaming related resources.
             - SteamRIP
             - RexaGames
             - OnlineFix
-### [Ascendara](https://ascendara.app/)
-    - Gets from FitGirl and SteamRIP
+### [Ascendara](https://ascendara.app/) ⭐
+    - Hydra Launcher but better UI
+    - Gets from SteamRIP
+    - Can use same sources as Hydra Launcher
 ### [Recomplauncher](https://recomplauncher.com/)
     - Catalogue of recomps
     - Has cloud save and may have multiple versions per game available
