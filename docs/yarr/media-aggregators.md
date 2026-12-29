@@ -94,7 +94,7 @@ Streaming site aggregators
 
 <details>
     <summary>Click here for more info to fine tune experience</summary>
-    - Change filter to have more seeders and file size to be reasonable (depends on you internet): https://aiostreamsfortheweebsstable.midnightignite.me/stremio/configure?page=filters&filter=size
+    - Change filter to have more seeders and file size to be reasonable (depends on your internet): https://aiostreamsfortheweebsstable.midnightignite.me/stremio/configure?page=filters
         - I recommend at least 20 seeders at 2GiB
     - For resolution I recommend 1080p or 720p, higher bitrate is more important than the amount of pixels being viewed
         - 4k at low bitrate will look blurray af, 1080p high bitrate will be a better viewing experience
