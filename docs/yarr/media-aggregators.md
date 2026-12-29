@@ -72,6 +72,29 @@ Streaming site aggregators
 7. Profit
 
 :::
+
+:::tip[AIOStreams]
+
+- This offers better plug and play experience as it ranks the best sources to be the first one to appear
+- For full yapping read this: https://numb3rs.stream/guide/3-AIOStreams/ the following will be a quick TLDR setup guide
+1. Visit: https://aiostreamsfortheweebsstable.midnightignite.me/
+2. Click on configure
+3. Select use a ready-made setup (should be the default)
+4. Click the use this setup in the bottom right of screen
+5. In the "Which services do you use?" section click the "I don't use any of these" in the bottom right of the popup.
+6. In "Options" section just press continue
+7. Get a TMDB API [here](https://www.themoviedb.org/settings/api), create an account if need.
+8. Paste your TMDB API in the form then continue
+9. In StreamIO login ask just skip it
+10. Then a page like this should appear press the copy button the paste the link in [Addons in Nuvio](https://nuvio.tv/account?tab=addons) (put it to the top)
+    ![](../../static/img/AIOStreams.png)
+
+    In [Nuvio Addons Web Page](https://nuvio.tv/account?tab=addons)
+    ![](../../static/img/NuvioAddonsAIOStream.png)
+
+
+:::
+
 ## [StreamIO](https://www.stremio.com/)
 - "Stremio is a modern media center that gives you the freedom to watch everything you want."
 - Has account system for cross device sync
@@ -90,6 +113,13 @@ Streaming site aggregators
 5. Search for Movie/Show
 6. ???
 7. Profit
+
+:::
+
+
+:::tip[AIOStreams]
+
+See in [Nuvio section](#nuvio-)
 
 :::
 
