@@ -92,3 +92,10 @@ Streaming site aggregators
 7. Profit
 
 :::
+
+## Additional Stuff
+### [FMHY's Streaming Apps section](https://fmhy.net/video#streaming-apps)
+- List of additional Apps
+### [VyseTV](https://vysetv.cc/)
+- Similar to cloudstream source wise
+- Auto picks best sources for viewing
