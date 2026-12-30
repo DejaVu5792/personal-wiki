@@ -75,6 +75,20 @@ Streaming site aggregators
 
 :::
 
+:::tip[More Sources]
+
+- See here: https://nuviohub.pages.dev/addons
+<details>
+    <summary>My recommended sources to explore</summary>
+    - Discount "AIOStreams": [Meteor](https://meteorfortheweebs.midnightignite.me/stremio/configure)
+    - Cloudstream extension based: [CNCVerse Bridge](https://cncverse.dpdns.org/configure)
+    - Quick Direct stream (no torrent): [Penguplay](https://pengu.uk/)
+        - Need google sign in, or discord
+</details>
+
+
+:::
+
 :::tip[AIOStreams]
 
 - This offers better plug and play experience as it ranks the best sources to be the first one to appear
