@@ -16,7 +16,9 @@ Streaming site aggregators
 |    Extensions    | Expansive, but very hit or miss              | Expansive, but difficult to configure                 | Expansive, but difficult to configure               |
 |   Multi-Device   | Scuffed                                      | Full Support (Need Sign-In)                           | Full Support (Need Sign-In)                         |
 |     Profiles     | Supported, split watch history               | Supported, split watch history                        | Supported, paid                                     |
-|  TV Experience   | Difficult to add extensions, hard to install | Very easy, especially in Android TV                   | Need "sideloading" and account sign for plugin sync |
+|  TV Experience   | Difficult to add extensions, hard to install | *Very easy, especially in Android TV                   | *Need "sideloading" in some cases |
+
+\*Setup rating assumes account is being used
 
 ## [Cloudstream](https://github.com/recloudstream/cloudstream) ⭐
 - Support Direct Streaming and P2P(Torrenting) sources
@@ -77,29 +79,48 @@ Streaming site aggregators
 
 - This offers better plug and play experience as it ranks the best sources to be the first one to appear
 - For full yapping read this: https://numb3rs.stream/guide/3-AIOStreams/ the following will be a quick TLDR setup guide
-1. Visit: https://aiostreamsfortheweebsstable.midnightignite.me/
-2. Click on configure
-3. Select use a ready-made setup (should be the default)
-4. Click the use this setup in the bottom right of screen
-5. In the "Which services do you use?" section click the "I don't use any of these" in the bottom right of the popup.
-6. In "Options" section just press continue
-7. Get a TMDB API [here](https://www.themoviedb.org/settings/api), create an account if need.
-8. Paste your TMDB API in the form then continue
-9. In StreamIO login ask just skip it
-10. Then a page like this should appear press the copy button the paste the link in [Addons in Nuvio](https://nuvio.tv/account?tab=addons) (put it to the top)
-    ![](../../static/img/AIOStreams.png)
-
-    In [Nuvio Addons Web Page](https://nuvio.tv/account?tab=addons)
-    ![](../../static/img/NuvioAddonsAIOStream.png)
-
 <details>
-    <summary>Click here for more info to fine tune experience</summary>
-    - Change filter to have more seeders and file size to be reasonable (depends on your internet): https://aiostreamsfortheweebsstable.midnightignite.me/stremio/configure?page=filters
-        - I recommend at least 20 seeders at 2GiB
-    - For resolution I recommend 1080p or 720p, higher bitrate is more important than the amount of pixels being viewed
-        - 4k at low bitrate will look blurray af, 1080p high bitrate will be a better viewing experience
+    <summary>Quick AIOStreams TLDR setup guide</summary>
+    1. Visit: https://aiostreamsfortheweebsstable.midnightignite.me/
+    2. Click on configure
+    3. Select use a ready-made setup (should be the default)
+    4. Click the use this setup in the bottom right of screen
+    5. In the "Which services do you use?" section click the "I don't use any of these" in the bottom right of the popup.
+    6. In "Options" section just press continue
+    7. Get a TMDB API [here](https://www.themoviedb.org/settings/api), create an account if need.
+    8. Paste your TMDB API in the form then continue
+    9. In StreamIO login ask just skip it
+    10. Then a page like this should appear press the copy button the paste the link in [Addons in Nuvio](https://nuvio.tv/account?tab=addons) (put it to the top)
+        ![](../../static/img/AIOStreams.png)
+
+        In [Nuvio Addons Web Page](https://nuvio.tv/account?tab=addons)
+        ![](../../static/img/NuvioAddonsAIOStream.png)
+
+        <details>
+            <summary>Click here for more info to fine tune experience</summary>
+            - Change filter to have more seeders and file size to be reasonable (depends on your internet): https://aiostreamsfortheweebsstable.midnightignite.me/stremio/configure?page=filters
+                - I recommend at least 20 seeders at 2GiB
+            - For resolution I recommend 1080p or 720p, higher bitrate is more important than the amount of pixels being viewed
+                - 4k at low bitrate will look blurray af, 1080p high bitrate will be a better viewing experience
+        </details>
 </details>
 :::
+### Alternative Nuvio Clients
+:::note[See upsteam list here]
+
+https://nuviohub.pages.dev/core-apps
+
+:::
+#### Mobile
+- [Nuvio Enhanced](https://github.com/luqmanfadlli/NuvioMobile-Enhanced)
+    - Add AniList scrobbling
+#### Android TV
+- [Nuvio Arc](https://github.com/ysosrs123/NuvioTV-Fork)
+    - Enhanced Nuvio Experience
+    - Has source ranking, AIOStreams still better but requires more setup than this
+- [Nuvio Legacy](https://github.com/iqui27/nuvio-native-legacy)
+    - Good UI
+    - Need server for torrenting
 
 ## [StreamIO](https://www.stremio.com/)
 - "Stremio is a modern media center that gives you the freedom to watch everything you want."
